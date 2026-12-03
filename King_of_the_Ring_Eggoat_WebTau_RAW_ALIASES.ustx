@@ -1,0 +1,1696 @@
+name: King of the Ring - Eggoat English CV (WebTau Raw Alias Draft)
+comment: >-
+  WebTau raw-alias draft for Eggoat English CV.
+  No phonemizer is assigned. Each note uses the exact voicebank alias 'laa'.
+  Pitches are approximate estimates from the supplied mixed audio, not a verified vocal transcription.
+ustx_version: '0.6'
+resolution: 480
+key: 0
+time_signatures:
+  - bar_position: 0
+    beat_per_bar: 4
+    beat_unit: 4
+tempos:
+  - position: 0
+    bpm: 161.499
+tracks:
+  - singer: ''
+    phonemizer: ''
+    track_name: Eggoat CV ENG - Vocal Draft
+    track_color: Blue
+    mute: false
+    solo: false
+    volume: 0
+    voice_color_names: []
+voice_parts:
+  - name: King of the Ring - Vocal Draft
+    track_no: 0
+    position: 0
+    duration: 273120
+    notes:
+      - position: 0
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 960
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 1440
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 1920
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 2880
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 3360
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 3840
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 4320
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 4800
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 5280
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 5760
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 6240
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 6720
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 7200
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 8160
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 8640
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 9120
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 9600
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 10080
+        duration: 960
+        tone: 63
+        lyric: laa
+      - position: 11040
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 11520
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 12000
+        duration: 960
+        tone: 70
+        lyric: laa
+      - position: 12960
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 13440
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 13920
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 14400
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 14880
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 15360
+        duration: 960
+        tone: 61
+        lyric: laa
+      - position: 16320
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 17760
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 18240
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 18720
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 19200
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 19680
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 20160
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 20640
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 21120
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 21600
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 22080
+        duration: 960
+        tone: 61
+        lyric: laa
+      - position: 23040
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 23520
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 24480
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 24960
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 25440
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 25920
+        duration: 960
+        tone: 58
+        lyric: laa
+      - position: 26880
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 27360
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 28320
+        duration: 960
+        tone: 54
+        lyric: laa
+      - position: 29280
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 30240
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 31680
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 32160
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 32640
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 33120
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 33600
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 34080
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 34560
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 35040
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 35520
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 36000
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 36480
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 36960
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 37440
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 37920
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 38400
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 38880
+        duration: 960
+        tone: 72
+        lyric: laa
+      - position: 39840
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 40800
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 41280
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 41760
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 42240
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 42720
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 43200
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 44160
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 45600
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 46080
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 47520
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 48000
+        duration: 2400
+        tone: 56
+        lyric: laa
+      - position: 50400
+        duration: 480
+        tone: 55
+        lyric: laa
+      - position: 50880
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 51360
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 51840
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 52320
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 52800
+        duration: 960
+        tone: 80
+        lyric: laa
+      - position: 53760
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 54240
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 55200
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 56640
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 57120
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 58560
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 59040
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 59520
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 60000
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 60480
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 60960
+        duration: 960
+        tone: 61
+        lyric: laa
+      - position: 61920
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 62400
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 62880
+        duration: 960
+        tone: 61
+        lyric: laa
+      - position: 63840
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 64320
+        duration: 1920
+        tone: 73
+        lyric: laa
+      - position: 66240
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 66720
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 67680
+        duration: 2400
+        tone: 80
+        lyric: laa
+      - position: 70080
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 70560
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 71520
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 72000
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 72480
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 73440
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 73920
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 75360
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 75840
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 77280
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 77760
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 78720
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 79200
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 79680
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 80160
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 80640
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 81120
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 81600
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 82560
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 83040
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 83520
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 84000
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 84480
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 84960
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 85440
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 86400
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 86880
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 87360
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 87840
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 88320
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 88800
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 89280
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 90240
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 90720
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 91200
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 91680
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 92160
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 92640
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 93120
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 93600
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 94080
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 94560
+        duration: 480
+        tone: 78
+        lyric: laa
+      - position: 95040
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 95520
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 96000
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 96480
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 96960
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 97440
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 97920
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 98400
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 99360
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 99840
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 100800
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 101280
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 101760
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 102240
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 102720
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 103200
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 103680
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 104160
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 105120
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 105600
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 106080
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 106560
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 107040
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 107520
+        duration: 480
+        tone: 74
+        lyric: laa
+      - position: 108000
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 108480
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 108960
+        duration: 480
+        tone: 62
+        lyric: laa
+      - position: 109440
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 109920
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 110400
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 110880
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 111360
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 111840
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 112800
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 113280
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 113760
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 114240
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 114720
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 115680
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 116160
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 116640
+        duration: 480
+        tone: 71
+        lyric: laa
+      - position: 117120
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 117600
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 118080
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 118560
+        duration: 1920
+        tone: 73
+        lyric: laa
+      - position: 120480
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 120960
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 121440
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 121920
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 122400
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 122880
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 123360
+        duration: 1440
+        tone: 68
+        lyric: laa
+      - position: 124800
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 125280
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 125760
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 126240
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 126720
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 127200
+        duration: 480
+        tone: 71
+        lyric: laa
+      - position: 127680
+        duration: 2400
+        tone: 56
+        lyric: laa
+      - position: 130080
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 130560
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 131040
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 131520
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 132000
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 132480
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 133440
+        duration: 2400
+        tone: 56
+        lyric: laa
+      - position: 135840
+        duration: 480
+        tone: 55
+        lyric: laa
+      - position: 136320
+        duration: 3360
+        tone: 56
+        lyric: laa
+      - position: 139680
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 140160
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 140640
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 141120
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 141600
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 142080
+        duration: 3840
+        tone: 56
+        lyric: laa
+      - position: 145920
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 146400
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 147840
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 148320
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 148800
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 149280
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 149760
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 150240
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 150720
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 151200
+        duration: 1440
+        tone: 61
+        lyric: laa
+      - position: 152640
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 153120
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 153600
+        duration: 3360
+        tone: 73
+        lyric: laa
+      - position: 156960
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 157440
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 157920
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 158400
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 158880
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 159360
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 159840
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 160800
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 161280
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 161760
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 162720
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 163200
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 163680
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 164160
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 165120
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 165600
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 166560
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 167040
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 167520
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 168480
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 168960
+        duration: 1440
+        tone: 73
+        lyric: laa
+      - position: 170400
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 170880
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 171360
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 171840
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 172320
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 172800
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 173760
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 174240
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 174720
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 175680
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 176160
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 176640
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 177120
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 177600
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 178080
+        duration: 1440
+        tone: 77
+        lyric: laa
+      - position: 179520
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 180000
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 180480
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 180960
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 181920
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 182400
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 182880
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 183360
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 183840
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 184320
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 184800
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 185280
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 185760
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 186720
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 187200
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 187680
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 188160
+        duration: 960
+        tone: 60
+        lyric: laa
+      - position: 189120
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 190080
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 190560
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 191040
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 191520
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 192000
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 192480
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 192960
+        duration: 1440
+        tone: 77
+        lyric: laa
+      - position: 194400
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 195360
+        duration: 960
+        tone: 75
+        lyric: laa
+      - position: 196320
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 196800
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 197280
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 197760
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 198240
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 198720
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 199200
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 199680
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 200160
+        duration: 480
+        tone: 64
+        lyric: laa
+      - position: 200640
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 201600
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 202080
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 203040
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 203520
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 204000
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 204960
+        duration: 960
+        tone: 70
+        lyric: laa
+      - position: 205920
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 206400
+        duration: 480
+        tone: 74
+        lyric: laa
+      - position: 206880
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 207360
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 207840
+        duration: 1440
+        tone: 77
+        lyric: laa
+      - position: 209280
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 209760
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 210240
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 210720
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 211200
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 211680
+        duration: 480
+        tone: 74
+        lyric: laa
+      - position: 212160
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 212640
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 213120
+        duration: 480
+        tone: 66
+        lyric: laa
+      - position: 213600
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 214080
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 214560
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 215040
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 215520
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 216000
+        duration: 480
+        tone: 76
+        lyric: laa
+      - position: 216480
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 216960
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 217440
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 217920
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 218880
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 219840
+        duration: 960
+        tone: 70
+        lyric: laa
+      - position: 220800
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 221280
+        duration: 480
+        tone: 74
+        lyric: laa
+      - position: 221760
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 222720
+        duration: 1440
+        tone: 73
+        lyric: laa
+      - position: 224160
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 224640
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 225120
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 225600
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 226080
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 226560
+        duration: 960
+        tone: 58
+        lyric: laa
+      - position: 227520
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 228000
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 228480
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 228960
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 229440
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 229920
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 230400
+        duration: 960
+        tone: 73
+        lyric: laa
+      - position: 231360
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 232800
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 233760
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 234240
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 234720
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 235200
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 235680
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 236160
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 236640
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 237600
+        duration: 1440
+        tone: 73
+        lyric: laa
+      - position: 239040
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 239520
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 240000
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 240480
+        duration: 480
+        tone: 72
+        lyric: laa
+      - position: 240960
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 241440
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 241920
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 242400
+        duration: 480
+        tone: 74
+        lyric: laa
+      - position: 242880
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 243360
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 243840
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 244320
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 244800
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 245280
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 246240
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 246720
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 247200
+        duration: 480
+        tone: 75
+        lyric: laa
+      - position: 247680
+        duration: 960
+        tone: 68
+        lyric: laa
+      - position: 248640
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 249120
+        duration: 1440
+        tone: 77
+        lyric: laa
+      - position: 250560
+        duration: 480
+        tone: 78
+        lyric: laa
+      - position: 251040
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 251520
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 252000
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 252480
+        duration: 1440
+        tone: 77
+        lyric: laa
+      - position: 253920
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 254400
+        duration: 480
+        tone: 56
+        lyric: laa
+      - position: 254880
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 255360
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 256320
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 256800
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 257280
+        duration: 480
+        tone: 80
+        lyric: laa
+      - position: 257760
+        duration: 480
+        tone: 58
+        lyric: laa
+      - position: 258240
+        duration: 480
+        tone: 54
+        lyric: laa
+      - position: 258720
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 259200
+        duration: 960
+        tone: 75
+        lyric: laa
+      - position: 260160
+        duration: 960
+        tone: 77
+        lyric: laa
+      - position: 261120
+        duration: 480
+        tone: 61
+        lyric: laa
+      - position: 261600
+        duration: 480
+        tone: 68
+        lyric: laa
+      - position: 262080
+        duration: 1440
+        tone: 56
+        lyric: laa
+      - position: 263520
+        duration: 480
+        tone: 78
+        lyric: laa
+      - position: 264000
+        duration: 480
+        tone: 65
+        lyric: laa
+      - position: 264480
+        duration: 960
+        tone: 70
+        lyric: laa
+      - position: 265440
+        duration: 480
+        tone: 77
+        lyric: laa
+      - position: 265920
+        duration: 480
+        tone: 73
+        lyric: laa
+      - position: 266400
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 266880
+        duration: 480
+        tone: 63
+        lyric: laa
+      - position: 267360
+        duration: 1440
+        tone: 60
+        lyric: laa
+      - position: 268800
+        duration: 480
+        tone: 70
+        lyric: laa
+      - position: 269280
+        duration: 480
+        tone: 60
+        lyric: laa
+      - position: 269760
+        duration: 960
+        tone: 56
+        lyric: laa
+      - position: 270720
+        duration: 2400
+        tone: 54
+        lyric: laa
+    curves: []
+wave_parts: []
