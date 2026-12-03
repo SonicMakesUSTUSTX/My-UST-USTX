@@ -1,0 +1,1693 @@
+name: King of the Ring - Eggoat English CV (Lyrics Draft)
+comment: Lyrics inserted from the user-provided text, one syllable per note, cycling through the supplied lyric excerpt to replace the placeholder la lyrics. This is a playable lyric-placement draft, not a verified transcription or vocal alignment to the supplied radio audio. The existing approximate pitch notes and timing are preserved. Select the Eggoat English CV singer and English CV phonemizer in OpenUtau.
+ustx_version: '0.6'
+resolution: 480
+key: 0
+time_signatures:
+- bar_position: 0
+  beat_per_bar: 4
+  beat_unit: 4
+tempos:
+- position: 0
+  bpm: 161.499
+tracks:
+- singer: ''
+  phonemizer: ''
+  track_name: Eggoat CV ENG - Vocal Draft
+  track_color: Blue
+  mute: false
+  solo: false
+  volume: 0
+  voice_color_names: []
+voice_parts:
+- name: King of the Ring - Vocal Draft
+  track_no: 0
+  position: 0
+  duration: 273120
+  notes:
+  - position: 0
+    duration: 960
+    tone: 77
+    lyric: I'm
+  - position: 960
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 1440
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 1920
+    duration: 960
+    tone: 56
+    lyric: of
+  - position: 2880
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 3360
+    duration: 480
+    tone: 56
+    lyric: Ring
+  - position: 3840
+    duration: 480
+    tone: 66
+    lyric: Come
+  - position: 4320
+    duration: 480
+    tone: 77
+    lyric: here
+  - position: 4800
+    duration: 480
+    tone: 73
+    lyric: and
+  - position: 5280
+    duration: 480
+    tone: 77
+    lyric: play
+  - position: 5760
+    duration: 480
+    tone: 61
+    lyric: with
+  - position: 6240
+    duration: 480
+    tone: 73
+    lyric: me
+  - position: 6720
+    duration: 480
+    tone: 60
+    lyric: Me
+  - position: 7200
+    duration: 960
+    tone: 77
+    lyric: the
+  - position: 8160
+    duration: 480
+    tone: 65
+    lyric: King
+  - position: 8640
+    duration: 480
+    tone: 68
+    lyric: of
+  - position: 9120
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 9600
+    duration: 480
+    tone: 60
+    lyric: Ring
+  - position: 10080
+    duration: 960
+    tone: 63
+    lyric: Bring
+  - position: 11040
+    duration: 480
+    tone: 77
+    lyric: ing
+  - position: 11520
+    duration: 480
+    tone: 72
+    lyric: you
+  - position: 12000
+    duration: 960
+    tone: 70
+    lyric: the
+  - position: 12960
+    duration: 480
+    tone: 77
+    lyric: en
+  - position: 13440
+    duration: 480
+    tone: 73
+    lyric: er
+  - position: 13920
+    duration: 480
+    tone: 56
+    lyric: gy
+  - position: 14400
+    duration: 480
+    tone: 60
+    lyric: King
+  - position: 14880
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 15360
+    duration: 960
+    tone: 61
+    lyric: the
+  - position: 16320
+    duration: 1440
+    tone: 56
+    lyric: Ring
+  - position: 17760
+    duration: 480
+    tone: 60
+    lyric: King
+  - position: 18240
+    duration: 480
+    tone: 58
+    lyric: of
+  - position: 18720
+    duration: 480
+    tone: 65
+    lyric: the
+  - position: 19200
+    duration: 480
+    tone: 68
+    lyric: Ring
+  - position: 19680
+    duration: 480
+    tone: 58
+    lyric: Come
+  - position: 20160
+    duration: 480
+    tone: 68
+    lyric: 'on'
+  - position: 20640
+    duration: 480
+    tone: 61
+    lyric: King
+  - position: 21120
+    duration: 480
+    tone: 60
+    lyric: of
+  - position: 21600
+    duration: 480
+    tone: 63
+    lyric: the
+  - position: 22080
+    duration: 960
+    tone: 61
+    lyric: Ring
+  - position: 23040
+    duration: 480
+    tone: 65
+    lyric: King
+  - position: 23520
+    duration: 960
+    tone: 56
+    lyric: of
+  - position: 24480
+    duration: 480
+    tone: 75
+    lyric: the
+  - position: 24960
+    duration: 480
+    tone: 63
+    lyric: Ring
+  - position: 25440
+    duration: 480
+    tone: 56
+    lyric: Come
+  - position: 25920
+    duration: 960
+    tone: 58
+    lyric: 'on'
+  - position: 26880
+    duration: 480
+    tone: 70
+    lyric: I'm
+  - position: 27360
+    duration: 960
+    tone: 68
+    lyric: the
+  - position: 28320
+    duration: 960
+    tone: 54
+    lyric: King
+  - position: 29280
+    duration: 960
+    tone: 73
+    lyric: of
+  - position: 30240
+    duration: 1440
+    tone: 56
+    lyric: the
+  - position: 31680
+    duration: 480
+    tone: 75
+    lyric: Ring
+  - position: 32160
+    duration: 480
+    tone: 68
+    lyric: Come
+  - position: 32640
+    duration: 480
+    tone: 60
+    lyric: here
+  - position: 33120
+    duration: 480
+    tone: 61
+    lyric: and
+  - position: 33600
+    duration: 480
+    tone: 77
+    lyric: play
+  - position: 34080
+    duration: 480
+    tone: 68
+    lyric: with
+  - position: 34560
+    duration: 480
+    tone: 70
+    lyric: me
+  - position: 35040
+    duration: 480
+    tone: 68
+    lyric: Me
+  - position: 35520
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 36000
+    duration: 480
+    tone: 80
+    lyric: King
+  - position: 36480
+    duration: 480
+    tone: 68
+    lyric: of
+  - position: 36960
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 37440
+    duration: 480
+    tone: 77
+    lyric: Ring
+  - position: 37920
+    duration: 480
+    tone: 56
+    lyric: Bring
+  - position: 38400
+    duration: 480
+    tone: 68
+    lyric: ing
+  - position: 38880
+    duration: 960
+    tone: 72
+    lyric: you
+  - position: 39840
+    duration: 960
+    tone: 68
+    lyric: the
+  - position: 40800
+    duration: 480
+    tone: 58
+    lyric: en
+  - position: 41280
+    duration: 480
+    tone: 70
+    lyric: er
+  - position: 41760
+    duration: 480
+    tone: 58
+    lyric: gy
+  - position: 42240
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 42720
+    duration: 480
+    tone: 60
+    lyric: of
+  - position: 43200
+    duration: 960
+    tone: 68
+    lyric: the
+  - position: 44160
+    duration: 1440
+    tone: 56
+    lyric: Ring
+  - position: 45600
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 46080
+    duration: 1440
+    tone: 56
+    lyric: of
+  - position: 47520
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 48000
+    duration: 2400
+    tone: 56
+    lyric: Ring
+  - position: 50400
+    duration: 480
+    tone: 55
+    lyric: Come
+  - position: 50880
+    duration: 480
+    tone: 56
+    lyric: 'on'
+  - position: 51360
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 51840
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 52320
+    duration: 480
+    tone: 77
+    lyric: the
+  - position: 52800
+    duration: 960
+    tone: 80
+    lyric: Ring
+  - position: 53760
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 54240
+    duration: 960
+    tone: 73
+    lyric: of
+  - position: 55200
+    duration: 1440
+    tone: 56
+    lyric: the
+  - position: 56640
+    duration: 480
+    tone: 54
+    lyric: Ring
+  - position: 57120
+    duration: 1440
+    tone: 56
+    lyric: Come
+  - position: 58560
+    duration: 480
+    tone: 54
+    lyric: 'on'
+  - position: 59040
+    duration: 480
+    tone: 56
+    lyric: I'm
+  - position: 59520
+    duration: 480
+    tone: 61
+    lyric: the
+  - position: 60000
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 60480
+    duration: 480
+    tone: 54
+    lyric: of
+  - position: 60960
+    duration: 960
+    tone: 61
+    lyric: the
+  - position: 61920
+    duration: 480
+    tone: 60
+    lyric: Ring
+  - position: 62400
+    duration: 480
+    tone: 54
+    lyric: Come
+  - position: 62880
+    duration: 960
+    tone: 61
+    lyric: here
+  - position: 63840
+    duration: 480
+    tone: 68
+    lyric: and
+  - position: 64320
+    duration: 1920
+    tone: 73
+    lyric: play
+  - position: 66240
+    duration: 480
+    tone: 80
+    lyric: with
+  - position: 66720
+    duration: 960
+    tone: 73
+    lyric: me
+  - position: 67680
+    duration: 2400
+    tone: 80
+    lyric: Me
+  - position: 70080
+    duration: 480
+    tone: 65
+    lyric: the
+  - position: 70560
+    duration: 960
+    tone: 56
+    lyric: King
+  - position: 71520
+    duration: 480
+    tone: 54
+    lyric: of
+  - position: 72000
+    duration: 480
+    tone: 61
+    lyric: the
+  - position: 72480
+    duration: 960
+    tone: 56
+    lyric: Ring
+  - position: 73440
+    duration: 480
+    tone: 54
+    lyric: Bring
+  - position: 73920
+    duration: 1440
+    tone: 56
+    lyric: ing
+  - position: 75360
+    duration: 480
+    tone: 54
+    lyric: you
+  - position: 75840
+    duration: 1440
+    tone: 56
+    lyric: the
+  - position: 77280
+    duration: 480
+    tone: 54
+    lyric: en
+  - position: 77760
+    duration: 960
+    tone: 56
+    lyric: er
+  - position: 78720
+    duration: 480
+    tone: 80
+    lyric: gy
+  - position: 79200
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 79680
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 80160
+    duration: 480
+    tone: 77
+    lyric: the
+  - position: 80640
+    duration: 480
+    tone: 73
+    lyric: Ring
+  - position: 81120
+    duration: 480
+    tone: 80
+    lyric: King
+  - position: 81600
+    duration: 960
+    tone: 73
+    lyric: of
+  - position: 82560
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 83040
+    duration: 480
+    tone: 80
+    lyric: Ring
+  - position: 83520
+    duration: 480
+    tone: 56
+    lyric: Come
+  - position: 84000
+    duration: 480
+    tone: 73
+    lyric: 'on'
+  - position: 84480
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 84960
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 85440
+    duration: 960
+    tone: 56
+    lyric: the
+  - position: 86400
+    duration: 480
+    tone: 54
+    lyric: Ring
+  - position: 86880
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 87360
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 87840
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 88320
+    duration: 480
+    tone: 54
+    lyric: Ring
+  - position: 88800
+    duration: 480
+    tone: 61
+    lyric: Come
+  - position: 89280
+    duration: 960
+    tone: 77
+    lyric: 'on'
+  - position: 90240
+    duration: 480
+    tone: 70
+    lyric: I'm
+  - position: 90720
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 91200
+    duration: 480
+    tone: 63
+    lyric: King
+  - position: 91680
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 92160
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 92640
+    duration: 480
+    tone: 58
+    lyric: Ring
+  - position: 93120
+    duration: 480
+    tone: 66
+    lyric: Come
+  - position: 93600
+    duration: 480
+    tone: 77
+    lyric: here
+  - position: 94080
+    duration: 480
+    tone: 73
+    lyric: and
+  - position: 94560
+    duration: 480
+    tone: 78
+    lyric: play
+  - position: 95040
+    duration: 480
+    tone: 61
+    lyric: with
+  - position: 95520
+    duration: 480
+    tone: 63
+    lyric: me
+  - position: 96000
+    duration: 480
+    tone: 60
+    lyric: Me
+  - position: 96480
+    duration: 480
+    tone: 77
+    lyric: the
+  - position: 96960
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 97440
+    duration: 480
+    tone: 77
+    lyric: of
+  - position: 97920
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 98400
+    duration: 960
+    tone: 56
+    lyric: Ring
+  - position: 99360
+    duration: 480
+    tone: 63
+    lyric: Bring
+  - position: 99840
+    duration: 960
+    tone: 77
+    lyric: ing
+  - position: 100800
+    duration: 480
+    tone: 73
+    lyric: you
+  - position: 101280
+    duration: 480
+    tone: 70
+    lyric: the
+  - position: 101760
+    duration: 480
+    tone: 61
+    lyric: en
+  - position: 102240
+    duration: 480
+    tone: 77
+    lyric: er
+  - position: 102720
+    duration: 480
+    tone: 73
+    lyric: gy
+  - position: 103200
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 103680
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 104160
+    duration: 960
+    tone: 77
+    lyric: the
+  - position: 105120
+    duration: 480
+    tone: 70
+    lyric: Ring
+  - position: 105600
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 106080
+    duration: 480
+    tone: 80
+    lyric: of
+  - position: 106560
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 107040
+    duration: 480
+    tone: 60
+    lyric: Ring
+  - position: 107520
+    duration: 480
+    tone: 74
+    lyric: Come
+  - position: 108000
+    duration: 480
+    tone: 66
+    lyric: 'on'
+  - position: 108480
+    duration: 480
+    tone: 77
+    lyric: King
+  - position: 108960
+    duration: 480
+    tone: 62
+    lyric: of
+  - position: 109440
+    duration: 480
+    tone: 77
+    lyric: the
+  - position: 109920
+    duration: 480
+    tone: 73
+    lyric: Ring
+  - position: 110400
+    duration: 480
+    tone: 75
+    lyric: King
+  - position: 110880
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 111360
+    duration: 480
+    tone: 65
+    lyric: the
+  - position: 111840
+    duration: 960
+    tone: 77
+    lyric: Ring
+  - position: 112800
+    duration: 480
+    tone: 68
+    lyric: Come
+  - position: 113280
+    duration: 480
+    tone: 56
+    lyric: 'on'
+  - position: 113760
+    duration: 480
+    tone: 72
+    lyric: I'm
+  - position: 114240
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 114720
+    duration: 960
+    tone: 77
+    lyric: King
+  - position: 115680
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 116160
+    duration: 480
+    tone: 70
+    lyric: the
+  - position: 116640
+    duration: 480
+    tone: 71
+    lyric: Ring
+  - position: 117120
+    duration: 480
+    tone: 77
+    lyric: Come
+  - position: 117600
+    duration: 480
+    tone: 73
+    lyric: here
+  - position: 118080
+    duration: 480
+    tone: 68
+    lyric: and
+  - position: 118560
+    duration: 1920
+    tone: 73
+    lyric: play
+  - position: 120480
+    duration: 480
+    tone: 80
+    lyric: with
+  - position: 120960
+    duration: 480
+    tone: 72
+    lyric: me
+  - position: 121440
+    duration: 480
+    tone: 80
+    lyric: Me
+  - position: 121920
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 122400
+    duration: 480
+    tone: 77
+    lyric: King
+  - position: 122880
+    duration: 480
+    tone: 70
+    lyric: of
+  - position: 123360
+    duration: 1440
+    tone: 68
+    lyric: the
+  - position: 124800
+    duration: 480
+    tone: 66
+    lyric: Ring
+  - position: 125280
+    duration: 480
+    tone: 68
+    lyric: Bring
+  - position: 125760
+    duration: 480
+    tone: 60
+    lyric: ing
+  - position: 126240
+    duration: 480
+    tone: 73
+    lyric: you
+  - position: 126720
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 127200
+    duration: 480
+    tone: 71
+    lyric: en
+  - position: 127680
+    duration: 2400
+    tone: 56
+    lyric: er
+  - position: 130080
+    duration: 480
+    tone: 70
+    lyric: gy
+  - position: 130560
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 131040
+    duration: 480
+    tone: 70
+    lyric: of
+  - position: 131520
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 132000
+    duration: 480
+    tone: 60
+    lyric: Ring
+  - position: 132480
+    duration: 960
+    tone: 68
+    lyric: King
+  - position: 133440
+    duration: 2400
+    tone: 56
+    lyric: of
+  - position: 135840
+    duration: 480
+    tone: 55
+    lyric: the
+  - position: 136320
+    duration: 3360
+    tone: 56
+    lyric: Ring
+  - position: 139680
+    duration: 480
+    tone: 54
+    lyric: Come
+  - position: 140160
+    duration: 480
+    tone: 56
+    lyric: 'on'
+  - position: 140640
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 141120
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 141600
+    duration: 480
+    tone: 61
+    lyric: the
+  - position: 142080
+    duration: 3840
+    tone: 56
+    lyric: Ring
+  - position: 145920
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 146400
+    duration: 1440
+    tone: 56
+    lyric: of
+  - position: 147840
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 148320
+    duration: 480
+    tone: 56
+    lyric: Ring
+  - position: 148800
+    duration: 480
+    tone: 77
+    lyric: Come
+  - position: 149280
+    duration: 480
+    tone: 56
+    lyric: 'on'
+  - position: 149760
+    duration: 480
+    tone: 61
+    lyric: I'm
+  - position: 150240
+    duration: 480
+    tone: 80
+    lyric: the
+  - position: 150720
+    duration: 480
+    tone: 77
+    lyric: King
+  - position: 151200
+    duration: 1440
+    tone: 61
+    lyric: of
+  - position: 152640
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 153120
+    duration: 480
+    tone: 61
+    lyric: Ring
+  - position: 153600
+    duration: 3360
+    tone: 73
+    lyric: Come
+  - position: 156960
+    duration: 480
+    tone: 54
+    lyric: here
+  - position: 157440
+    duration: 480
+    tone: 80
+    lyric: and
+  - position: 157920
+    duration: 480
+    tone: 61
+    lyric: play
+  - position: 158400
+    duration: 480
+    tone: 80
+    lyric: with
+  - position: 158880
+    duration: 480
+    tone: 54
+    lyric: me
+  - position: 159360
+    duration: 480
+    tone: 61
+    lyric: Me
+  - position: 159840
+    duration: 960
+    tone: 56
+    lyric: the
+  - position: 160800
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 161280
+    duration: 480
+    tone: 61
+    lyric: of
+  - position: 161760
+    duration: 960
+    tone: 56
+    lyric: the
+  - position: 162720
+    duration: 480
+    tone: 54
+    lyric: Ring
+  - position: 163200
+    duration: 480
+    tone: 80
+    lyric: Bring
+  - position: 163680
+    duration: 480
+    tone: 61
+    lyric: ing
+  - position: 164160
+    duration: 960
+    tone: 56
+    lyric: you
+  - position: 165120
+    duration: 480
+    tone: 80
+    lyric: the
+  - position: 165600
+    duration: 960
+    tone: 73
+    lyric: en
+  - position: 166560
+    duration: 480
+    tone: 56
+    lyric: er
+  - position: 167040
+    duration: 480
+    tone: 80
+    lyric: gy
+  - position: 167520
+    duration: 960
+    tone: 73
+    lyric: King
+  - position: 168480
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 168960
+    duration: 1440
+    tone: 73
+    lyric: the
+  - position: 170400
+    duration: 480
+    tone: 65
+    lyric: Ring
+  - position: 170880
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 171360
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 171840
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 172320
+    duration: 480
+    tone: 61
+    lyric: Ring
+  - position: 172800
+    duration: 960
+    tone: 56
+    lyric: Come
+  - position: 173760
+    duration: 480
+    tone: 54
+    lyric: 'on'
+  - position: 174240
+    duration: 480
+    tone: 65
+    lyric: King
+  - position: 174720
+    duration: 960
+    tone: 56
+    lyric: of
+  - position: 175680
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 176160
+    duration: 480
+    tone: 61
+    lyric: Ring
+  - position: 176640
+    duration: 480
+    tone: 73
+    lyric: King
+  - position: 177120
+    duration: 480
+    tone: 61
+    lyric: of
+  - position: 177600
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 178080
+    duration: 1440
+    tone: 77
+    lyric: Ring
+  - position: 179520
+    duration: 480
+    tone: 70
+    lyric: Come
+  - position: 180000
+    duration: 480
+    tone: 56
+    lyric: 'on'
+  - position: 180480
+    duration: 480
+    tone: 63
+    lyric: I'm
+  - position: 180960
+    duration: 960
+    tone: 56
+    lyric: the
+  - position: 181920
+    duration: 480
+    tone: 58
+    lyric: King
+  - position: 182400
+    duration: 480
+    tone: 66
+    lyric: of
+  - position: 182880
+    duration: 480
+    tone: 77
+    lyric: the
+  - position: 183360
+    duration: 480
+    tone: 65
+    lyric: Ring
+  - position: 183840
+    duration: 480
+    tone: 77
+    lyric: Come
+  - position: 184320
+    duration: 480
+    tone: 73
+    lyric: here
+  - position: 184800
+    duration: 480
+    tone: 75
+    lyric: and
+  - position: 185280
+    duration: 480
+    tone: 63
+    lyric: play
+  - position: 185760
+    duration: 960
+    tone: 77
+    lyric: with
+  - position: 186720
+    duration: 480
+    tone: 70
+    lyric: me
+  - position: 187200
+    duration: 480
+    tone: 68
+    lyric: Me
+  - position: 187680
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 188160
+    duration: 960
+    tone: 60
+    lyric: King
+  - position: 189120
+    duration: 960
+    tone: 77
+    lyric: of
+  - position: 190080
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 190560
+    duration: 480
+    tone: 70
+    lyric: Ring
+  - position: 191040
+    duration: 480
+    tone: 54
+    lyric: Bring
+  - position: 191520
+    duration: 480
+    tone: 77
+    lyric: ing
+  - position: 192000
+    duration: 480
+    tone: 73
+    lyric: you
+  - position: 192480
+    duration: 480
+    tone: 63
+    lyric: the
+  - position: 192960
+    duration: 1440
+    tone: 77
+    lyric: en
+  - position: 194400
+    duration: 960
+    tone: 68
+    lyric: er
+  - position: 195360
+    duration: 960
+    tone: 75
+    lyric: gy
+  - position: 196320
+    duration: 480
+    tone: 56
+    lyric: King
+  - position: 196800
+    duration: 480
+    tone: 58
+    lyric: of
+  - position: 197280
+    duration: 480
+    tone: 66
+    lyric: the
+  - position: 197760
+    duration: 480
+    tone: 77
+    lyric: Ring
+  - position: 198240
+    duration: 480
+    tone: 66
+    lyric: King
+  - position: 198720
+    duration: 480
+    tone: 77
+    lyric: of
+  - position: 199200
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 199680
+    duration: 480
+    tone: 63
+    lyric: Ring
+  - position: 200160
+    duration: 480
+    tone: 64
+    lyric: Come
+  - position: 200640
+    duration: 960
+    tone: 77
+    lyric: 'on'
+  - position: 201600
+    duration: 480
+    tone: 70
+    lyric: King
+  - position: 202080
+    duration: 960
+    tone: 68
+    lyric: of
+  - position: 203040
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 203520
+    duration: 480
+    tone: 68
+    lyric: Ring
+  - position: 204000
+    duration: 960
+    tone: 77
+    lyric: King
+  - position: 204960
+    duration: 960
+    tone: 70
+    lyric: of
+  - position: 205920
+    duration: 480
+    tone: 66
+    lyric: the
+  - position: 206400
+    duration: 480
+    tone: 74
+    lyric: Ring
+  - position: 206880
+    duration: 480
+    tone: 73
+    lyric: Come
+  - position: 207360
+    duration: 480
+    tone: 60
+    lyric: 'on'
+  - position: 207840
+    duration: 1440
+    tone: 77
+    lyric: I'm
+  - position: 209280
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 209760
+    duration: 480
+    tone: 75
+    lyric: King
+  - position: 210240
+    duration: 480
+    tone: 72
+    lyric: of
+  - position: 210720
+    duration: 480
+    tone: 56
+    lyric: the
+  - position: 211200
+    duration: 480
+    tone: 72
+    lyric: Ring
+  - position: 211680
+    duration: 480
+    tone: 74
+    lyric: Come
+  - position: 212160
+    duration: 480
+    tone: 66
+    lyric: here
+  - position: 212640
+    duration: 480
+    tone: 77
+    lyric: and
+  - position: 213120
+    duration: 480
+    tone: 66
+    lyric: play
+  - position: 213600
+    duration: 480
+    tone: 77
+    lyric: with
+  - position: 214080
+    duration: 480
+    tone: 73
+    lyric: me
+  - position: 214560
+    duration: 480
+    tone: 75
+    lyric: Me
+  - position: 215040
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 215520
+    duration: 480
+    tone: 77
+    lyric: King
+  - position: 216000
+    duration: 480
+    tone: 76
+    lyric: of
+  - position: 216480
+    duration: 480
+    tone: 70
+    lyric: the
+  - position: 216960
+    duration: 480
+    tone: 68
+    lyric: Ring
+  - position: 217440
+    duration: 480
+    tone: 60
+    lyric: Bring
+  - position: 217920
+    duration: 960
+    tone: 68
+    lyric: ing
+  - position: 218880
+    duration: 960
+    tone: 77
+    lyric: you
+  - position: 219840
+    duration: 960
+    tone: 70
+    lyric: the
+  - position: 220800
+    duration: 480
+    tone: 77
+    lyric: en
+  - position: 221280
+    duration: 480
+    tone: 74
+    lyric: er
+  - position: 221760
+    duration: 960
+    tone: 68
+    lyric: gy
+  - position: 222720
+    duration: 1440
+    tone: 73
+    lyric: King
+  - position: 224160
+    duration: 480
+    tone: 77
+    lyric: of
+  - position: 224640
+    duration: 480
+    tone: 75
+    lyric: the
+  - position: 225120
+    duration: 480
+    tone: 60
+    lyric: Ring
+  - position: 225600
+    duration: 480
+    tone: 72
+    lyric: King
+  - position: 226080
+    duration: 480
+    tone: 60
+    lyric: of
+  - position: 226560
+    duration: 960
+    tone: 58
+    lyric: the
+  - position: 227520
+    duration: 480
+    tone: 70
+    lyric: Ring
+  - position: 228000
+    duration: 480
+    tone: 68
+    lyric: Come
+  - position: 228480
+    duration: 480
+    tone: 70
+    lyric: 'on'
+  - position: 228960
+    duration: 480
+    tone: 54
+    lyric: King
+  - position: 229440
+    duration: 480
+    tone: 68
+    lyric: of
+  - position: 229920
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 230400
+    duration: 960
+    tone: 73
+    lyric: Ring
+  - position: 231360
+    duration: 1440
+    tone: 56
+    lyric: King
+  - position: 232800
+    duration: 960
+    tone: 68
+    lyric: of
+  - position: 233760
+    duration: 480
+    tone: 58
+    lyric: the
+  - position: 234240
+    duration: 480
+    tone: 77
+    lyric: Ring
+  - position: 234720
+    duration: 480
+    tone: 68
+    lyric: Come
+  - position: 235200
+    duration: 480
+    tone: 70
+    lyric: 'on'
+  - position: 235680
+    duration: 480
+    tone: 68
+    lyric: I'm
+  - position: 236160
+    duration: 480
+    tone: 73
+    lyric: the
+  - position: 236640
+    duration: 960
+    tone: 68
+    lyric: King
+  - position: 237600
+    duration: 1440
+    tone: 73
+    lyric: of
+  - position: 239040
+    duration: 480
+    tone: 68
+    lyric: the
+  - position: 239520
+    duration: 480
+    tone: 72
+    lyric: Ring
+  - position: 240000
+    duration: 480
+    tone: 60
+    lyric: Come
+  - position: 240480
+    duration: 480
+    tone: 72
+    lyric: here
+  - position: 240960
+    duration: 480
+    tone: 56
+    lyric: and
+  - position: 241440
+    duration: 480
+    tone: 70
+    lyric: play
+  - position: 241920
+    duration: 480
+    tone: 58
+    lyric: with
+  - position: 242400
+    duration: 480
+    tone: 74
+    lyric: me
+  - position: 242880
+    duration: 480
+    tone: 70
+    lyric: Me
+  - position: 243360
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 243840
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 244320
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 244800
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 245280
+    duration: 960
+    tone: 56
+    lyric: Ring
+  - position: 246240
+    duration: 480
+    tone: 61
+    lyric: Bring
+  - position: 246720
+    duration: 480
+    tone: 56
+    lyric: ing
+  - position: 247200
+    duration: 480
+    tone: 75
+    lyric: you
+  - position: 247680
+    duration: 960
+    tone: 68
+    lyric: the
+  - position: 248640
+    duration: 480
+    tone: 70
+    lyric: en
+  - position: 249120
+    duration: 1440
+    tone: 77
+    lyric: er
+  - position: 250560
+    duration: 480
+    tone: 78
+    lyric: gy
+  - position: 251040
+    duration: 480
+    tone: 73
+    lyric: King
+  - position: 251520
+    duration: 480
+    tone: 68
+    lyric: of
+  - position: 252000
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 252480
+    duration: 1440
+    tone: 77
+    lyric: Ring
+  - position: 253920
+    duration: 480
+    tone: 68
+    lyric: King
+  - position: 254400
+    duration: 480
+    tone: 56
+    lyric: of
+  - position: 254880
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 255360
+    duration: 960
+    tone: 56
+    lyric: Ring
+  - position: 256320
+    duration: 480
+    tone: 73
+    lyric: Come
+  - position: 256800
+    duration: 480
+    tone: 61
+    lyric: 'on'
+  - position: 257280
+    duration: 480
+    tone: 80
+    lyric: King
+  - position: 257760
+    duration: 480
+    tone: 58
+    lyric: of
+  - position: 258240
+    duration: 480
+    tone: 54
+    lyric: the
+  - position: 258720
+    duration: 480
+    tone: 73
+    lyric: Ring
+  - position: 259200
+    duration: 960
+    tone: 75
+    lyric: King
+  - position: 260160
+    duration: 960
+    tone: 77
+    lyric: of
+  - position: 261120
+    duration: 480
+    tone: 61
+    lyric: the
+  - position: 261600
+    duration: 480
+    tone: 68
+    lyric: Ring
+  - position: 262080
+    duration: 1440
+    tone: 56
+    lyric: Come
+  - position: 263520
+    duration: 480
+    tone: 78
+    lyric: 'on'
+  - position: 264000
+    duration: 480
+    tone: 65
+    lyric: I'm
+  - position: 264480
+    duration: 960
+    tone: 70
+    lyric: the
+  - position: 265440
+    duration: 480
+    tone: 77
+    lyric: King
+  - position: 265920
+    duration: 480
+    tone: 73
+    lyric: of
+  - position: 266400
+    duration: 480
+    tone: 60
+    lyric: the
+  - position: 266880
+    duration: 480
+    tone: 63
+    lyric: Ring
+  - position: 267360
+    duration: 1440
+    tone: 60
+    lyric: Come
+  - position: 268800
+    duration: 480
+    tone: 70
+    lyric: here
+  - position: 269280
+    duration: 480
+    tone: 60
+    lyric: and
+  - position: 269760
+    duration: 960
+    tone: 56
+    lyric: play
+  - position: 270720
+    duration: 2400
+    tone: 54
+    lyric: with
+  curves: []
+wave_parts: []
